@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>TinyArcade | Mini Games Hub</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div id="app">
+        <!-- Header -->
+        <header class="header">
+            <div class="logo">Tiny<span>Arcade</span></div>
+            <div class="stats">
+                <div class="stat-item">
+                    <span class="label">Total Score</span>
+                    <span id="total-score" class="value">0</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content (Game Hub or Game View) -->
+        <main id="main-content">
+            <!-- Game Hub View -->
+            <section id="hub-view" class="view active">
+                <div class="hero">
+                    <h1>¡Juega Rápido!</h1>
+                    <p>Mini juegos adictivos en un solo lugar.</p>
+                </div>
+                <div class="game-grid" id="game-grid">
+                    <!-- Game cards will be injected here -->
+                </div>
+            </section>
+
+            <!-- Game Container View -->
+            <section id="game-view" class="view">
+                <div class="game-header">
+                    <button id="back-to-hub" class="btn-back">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M19 12H5M12 19l-7-7 7-7" />
+                        </svg>
+                        Volver
+                    </button>
+                    <h2 id="current-game-title">Juego</h2>
+                </div>
+                <div id="game-container">
+                    <!-- Game specific HTML will be injected here -->
+                </div>
+            </section>
+        </main>
+
+        <!-- Navigation Placeholder (if needed) -->
+    </div>
+
+    <!-- Scripts -->
+    <script src="games/clicker.js"></script>
+    <script src="games/memory.js"></script>
+    <script src="games/color-rush.js"></script>
+    <script src="games/emoji-pop.js"></script>
+    <script src="games/math-dash.js"></script>
+    <script src="games/reflex.js"></script>
+    <script src="games/pattern.js"></script>
+    <script src="games/scramble.js"></script>
+    <script src="games/shapes.js"></script>
+    <script src="games/typer.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
